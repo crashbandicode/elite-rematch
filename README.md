@@ -40,15 +40,50 @@ On a Switch: 0.4.0 has been on the operator's card since 2026-10-31. On
 directions, entering and leaving Elite Smash
 ([details](docs/SAFETY.md#on-a-switch)).
 
-## Install
+## Current release
 
-Tested on: Super Smash Bros. Ultimate 13.0.5 · Switch firmware 23.5.0 · Atmosphère 1.12.2
+elite-rematch v0.4.0 · 2026-11-18. For Quickplay players who want a rematch after entering or leaving Elite Smash.
 
-Copy `libelite_rematch.nro` to
-`sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`. It
-writes one install line to `sd:/ultimate/elite-rematch/events.log` (each
-hook and how it went in); on any other game version it installs nothing.
-Like the other plugins it keeps no thread and makes no heap allocation.
+### What you need
+
+| Thing | Upstream | Our fork | What the fork changes |
+| --- | --- | --- | --- |
+| Switch firmware | [23.5.0](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22525) | — | — |
+| Atmosphère | [1.12.2](https://github.com/Atmosphere-NX/Atmosphere/releases/latest) | [Patched Atmosphère](https://git.syntaxbyexample.com/intpa/atmosphere-ro-cleanup-p1) | Releases resources when a plugin fails to load. |
+| Super Smash Bros. Ultimate | 13.0.5 | — | — |
+| Skyline | [latest](https://github.com/skyline-dev/skyline/releases/latest) | [Patched Skyline](https://git.syntaxbyexample.com/intpa/skyline) | Protects the log queue when multiple threads write to it. |
+
+### Install
+
+1. Fully close Smash. Open [the v0.4.0 downloads](https://git.syntaxbyexample.com/intpa/elite-rematch/releases/tag/v0.4.0).
+2. Copy `libelite_rematch.nro` to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libelite_rematch.nro`, replacing the previous file.
+3. Start Smash.
+
+Keep `manifest.json` and `SHA256SUMS.txt` on your computer for file verification.
+
+**Update** Close Smash and replace the existing NRO at the same path.
+
+**Uninstall** Close Smash, delete `libelite_rematch.nro` from the plugins folder and restart Smash.
+
+### What changed
+
+| Feature | Change |
+| --- | --- |
+| [Elite Smash notice](https://git.syntaxbyexample.com/intpa/elite-rematch/src/tag/v0.4.0/docs/SAFETY.md) | Adds Yes and No to the notice so both players can choose a rematch. |
+| [Opponent compatibility](https://git.syntaxbyexample.com/intpa/elite-rematch/src/tag/v0.4.0/docs/SAFETY.md) | Works when only one player has installed the plugin. |
+
+### Tested on
+
+| Feature | Hardware | Eden |
+| --- | --- | --- |
+| Elite Smash notice | no | yes |
+| Opponent compatibility | no | yes |
+
+“No” means the release records do not confirm that feature on that platform.
+
+### Known limits
+
+Both players must choose Yes. The notice appears once per lobby. [Details](https://git.syntaxbyexample.com/intpa/elite-rematch/src/tag/v0.4.0/docs/SAFETY.md).
 
 ## More
 
