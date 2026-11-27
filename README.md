@@ -12,8 +12,8 @@ and "Rematch?", with No and Yes.
 
 | | Without the plugin | With elite-rematch |
 |---|---|---|
-| **Entering Elite Smash** | ![Entering, without the plugin: the notice has no buttons](docs/media/before-entered.gif) | ![Entering, with the plugin: notice and Rematch? with No and Yes](docs/media/entered.gif) |
-| **Leaving Elite Smash** | ![Leaving, without the plugin: the notice has no buttons](docs/media/before-left.gif) | ![Leaving, with the plugin: notice and Rematch? with No and Yes](docs/media/left.gif) |
+| **Entering Elite Smash** | <video src="https://git.syntaxbyexample.com/intpa/elite-rematch/media/blob/94d4b38bc7ec6b010d8af824304b269e108bd775" aria-label="Entering, without the plugin: the notice has no buttons" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/before-entered.mp4) | <video src="https://git.syntaxbyexample.com/intpa/elite-rematch/media/blob/3cd7f63e6dd9b5e40fbf4bc04f2d05c39659196c" aria-label="Entering, with the plugin: notice and Rematch? with No and Yes" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/entered.mp4) |
+| **Leaving Elite Smash** | <video src="https://git.syntaxbyexample.com/intpa/elite-rematch/media/blob/3c9bde58a0c5e7cd0c641733f0e0958b0f0a0e75" aria-label="Leaving, without the plugin: the notice has no buttons" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/before-left.mp4) | <video src="https://git.syntaxbyexample.com/intpa/elite-rematch/media/blob/7fc6cecf9f34ba8e639ca07288de7af59af5714b" aria-label="Leaving, with the plugin: notice and Rematch? with No and Yes" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/left.mp4) |
 
 *Eden, 2026-10-31 (runs e27, e28, e29, e31), the same route each time: a
 real Elite Smash change, against a console without the plugin. Without it,
