@@ -3,7 +3,7 @@
 
 > **Disclaimer:** this project was developed with the assistance of AI
 > (Claude, Codex and other coding agents) under the operator's direction and
-> review. Nothing is claimed beyond the dated tests cited below.
+> review.
 
 Skyline plugin for Super Smash Bros. Ultimate 13.0.5 that keeps the online
 rematch when you enter or leave Elite Smash. The game normally replaces
@@ -75,12 +75,19 @@ Keep `manifest.json` and `SHA256SUMS.txt` on your computer for file verification
 
 ### Tested on
 
+**Hardware tested:** The release ran on a Nintendo Switch across four boots in an 8.5-hour session on December 5, 2026, with no crash or hang.
+
+<details>
+<summary>Test results</summary>
+
 | Feature | Hardware | Eden |
 | --- | --- | --- |
-| Elite Smash notice | no | yes |
+| Elite Smash notice | Operator confirmed rematches entering and leaving Elite Smash | yes |
 | Opponent compatibility | no | yes |
 
-“No” means the release records do not confirm that feature on that platform.
+“No” marks an unrecorded feature check.
+
+</details>
 
 ### Known limits
 
